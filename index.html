@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <h1>Kalkulator Sederhana</h1>
+        
+        <div class="input-group">
+            <label for="num1">Angka Pertama:</label>
+            <input type="number" id="num1" placeholder="Masukkan angka pertama">
+        </div>
+        
+        <div class="input-group">
+            <label for="num2">Angka Kedua:</label>
+            <input type="number" id="num2" placeholder="Masukkan angka kedua">
+        </div>
+        
+        <div class="button-group">
+            <button class="operator-btn" id="add">+</button>
+            <button class="operator-btn" id="subtract">-</button>
+            <button class="operator-btn" id="multiply">×</button>
+            <button class="operator-btn" id="divide">÷</button>
+        </div>
+        
+        <div class="result">
+            <h2>Hasil: <span id="result">0</span></h2>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
